@@ -1,5 +1,9 @@
 /* BASICS */
 
+#mergely-splash{
+  display:none;
+}
+
 .CodeMirror {
   /* Set height, width, borders, and global font properties here */
   font-family: monospace;
